@@ -1,0 +1,10 @@
+flask
+mss
+pynput
+opencv-python
+pillow
+requests
+torch
+torchvision
+numpy
+tqdm

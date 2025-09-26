@@ -1,0 +1,10 @@
+true\pred,straight,left,right,accelerate,brake,left+accelerate,right+accelerate,left+brake,right+brake
+straight,47,5,9,14,0,8,5,0,0
+left,0,8,2,1,0,7,1,0,0
+right,1,1,7,3,0,0,1,0,0
+accelerate,19,3,13,59,0,28,26,1,0
+brake,0,0,0,0,0,0,0,0,0
+left+accelerate,5,4,2,10,0,19,1,0,0
+right+accelerate,3,0,1,4,0,0,11,0,0
+left+brake,0,0,0,0,0,0,0,0,0
+right+brake,0,0,0,0,0,0,0,0,0
