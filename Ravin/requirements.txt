@@ -1,10 +1,8 @@
-flask
+fastai>=2.7
 mss
 pynput
 opencv-python
 pillow
-requests
 torch
 torchvision
 numpy
-tqdm
