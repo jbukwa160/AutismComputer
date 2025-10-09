@@ -96,7 +96,7 @@ def on_press(key):
         pass
 
 def on_release(key):
-    from pynput.keyboard import Key
+    from pynput.keyboard import Keyr
     if key in key_state: key_state.remove(key)
     try:
         if key.char == 'w' and Key.up in key_state: key_state.remove(Key.up)
@@ -109,6 +109,7 @@ def on_release(key):
 def main():
     global recording, session_dir
     DATA_ROOT.mkdir(exist_ok=True)
+    sleep(5)
     print("Controls: r=start, t=pause/resume, q/ESC=quit. Drive with ARROW KEYS.")
     listener = keyboard.Listener(on_press=on_press, on_release=on_release)
     listener.start()
@@ -138,4 +139,5 @@ def main():
     print("Recorder stopped.")
 
 if __name__ == "__main__":
+    
     main()
